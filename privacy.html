@@ -30,7 +30,7 @@ personal Google backup.</p>
 <p>The free version of the app shows ads provided by <strong>Google AdMob</strong>. To show ads, measure them and prevent fraud,
 the Google Mobile Ads SDK may collect and process information such as:</p>
 <ul>
-  <li>Device identifiers, including the Android Advertising ID (where you allow it);</li>
+  <li>Device or app identifiers used by the ads SDK (not the Android Advertising ID, which the app does not request);</li>
   <li>IP address and the approximate location derived from it;</li>
   <li>Information about your device and the app (model, OS version, language, app version);</li>
   <li>Interactions with ads (views, clicks) and diagnostic information (crashes, performance).</li>
@@ -38,11 +38,11 @@ the Google Mobile Ads SDK may collect and process information such as:</p>
 <p>This information is processed by Google under
 <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a>. Learn how Google uses information from apps
 that use its services at <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.</p>
-<p><strong>Your choices.</strong> If you are in the European Economic Area, the UK, Switzerland or a region with similar laws,
-the app asks for your consent (through Google’s consent tool) before ads may be personalised, and you can change your choice
-at any time in <em>Settings → Ad privacy choices</em>. On any Android device you can reset or delete your Advertising ID
-in your device settings (<em>Settings → Privacy → Ads</em>). Buying “Remove Ads” turns off interstitial ads.</p>
-<p>Ads are configured to be suitable for a general audience. The app is not directed at children under 13.</p>
+<p><strong>No personalised ads.</strong> Because some players may be teenagers, the app asks Google to treat every ad request as
+child-directed. Ads are not personalised, are not based on your interests, and are limited to content rated for general
+audiences (G). If the law where you live requires a choice about ads, Google’s consent tool shows it, and you can change it
+in <em>Settings → Ad privacy choices</em>. Buying “Remove Ads” turns off interstitial ads.</p>
+<p>The app is not directed at children under 13.</p>
 
 <h2>3. In-app purchases (Google Play)</h2>
 <p>Purchases such as “Remove Ads” are processed by <strong>Google Play</strong>. We do not receive or store your payment
@@ -53,7 +53,6 @@ details. Google Play tells the app only whether a purchase was made so it can un
 <ul>
   <li><strong>Internet / network state</strong> – to load ads and talk to Google Play.</li>
   <li><strong>Vibrate</strong> – for haptic feedback (can be turned off in Settings).</li>
-  <li><strong>Advertising ID</strong> – used by Google AdMob as described above.</li>
 </ul>
 <p>The app does not access your contacts, photos, camera, microphone, precise location or files.</p>
 
